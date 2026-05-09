@@ -1,0 +1,16 @@
+﻿@model List<Students.Models.Department>
+
+<h2>Departments</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+    </tr>
+
+    @foreach (var d in Model)
+    {
+        <tr>
+            <td>@d.DepartmentName</td>
+        </tr>
+    }
+</table>

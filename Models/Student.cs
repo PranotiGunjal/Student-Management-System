@@ -1,0 +1,16 @@
+﻿// Models/Student.cs
+namespace Students.Models
+{
+    public class Student
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public int Age { get; set; }
+        public string Course { get; set; } = string.Empty;
+        public DateTime CreatedDate { get; set; } = DateTime.UtcNow;
+        public string? Country { get; set; }
+        public string? State { get; set; }
+        public int? DepartmentId { get; set; }
+    }
+}
